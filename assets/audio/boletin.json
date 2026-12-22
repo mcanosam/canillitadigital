@@ -4,9 +4,9 @@
   "voice": "es_AR-daniela-high",
   "engine": "Piper TTS",
   "version": "1.29.0",
-  "generatedAt": "2026-12-21T19:36:58.769Z",
+  "generatedAt": "2026-12-22T17:30:14.164Z",
   "baseRate": 1,
-  "duration": 173.55,
+  "duration": 172.58,
   "segments": [
     {
       "kind": "identificacion",
@@ -14,7 +14,7 @@
     },
     {
       "kind": "saludo",
-      "text": "Son las cuatro y treinta y seis de la tarde. Buenas tardes."
+      "text": "Son las dos y media de la tarde. Buenas tardes."
     },
     {
       "kind": "titular",
@@ -96,79 +96,79 @@
     },
     {
       "segment": 1,
-      "start": 2.466
+      "start": 2.545
     },
     {
       "segment": 2,
-      "start": 5.792
+      "start": 5.347
     },
     {
       "segment": 3,
-      "start": 10.423
+      "start": 9.871
     },
     {
       "segment": 4,
-      "start": 74.767
+      "start": 74.328
     },
     {
       "segment": 5,
-      "start": 76.043
+      "start": 75.571
     },
     {
       "segment": 6,
-      "start": 80.362
+      "start": 79.963
     },
     {
       "segment": 7,
-      "start": 82.114
+      "start": 81.752
     },
     {
       "segment": 8,
-      "start": 86.074
+      "start": 85.842
     },
     {
       "segment": 9,
-      "start": 87.904
+      "start": 87.648
     },
     {
       "segment": 10,
-      "start": 92.41
+      "start": 92.03
     },
     {
       "segment": 11,
-      "start": 93.688
+      "start": 93.298
     },
     {
       "segment": 12,
-      "start": 97.612
+      "start": 97.123
     },
     {
       "segment": 13,
-      "start": 99.365
+      "start": 98.902
     },
     {
       "segment": 14,
-      "start": 103.422
+      "start": 102.888
     },
     {
       "segment": 15,
-      "start": 158.819
+      "start": 157.969
     },
     {
       "segment": 16,
-      "start": 160.731
+      "start": 159.857
     },
     {
       "segment": 17,
-      "start": 163.931
+      "start": 163.007
     },
     {
       "segment": 18,
-      "start": 165.882
+      "start": 164.871
     },
     {
       "segment": 19,
-      "start": 170.486
+      "start": 169.536
     }
   ]
 }
